@@ -21,5 +21,5 @@ if st.button("Save Customer"):
     st.warning("please enter customer name and number")
     
 st. subheader("Customers List")
-st. write("st.session_state.customers")
+st. write(st.session_state.customers)
     
