@@ -1,5 +1,5 @@
 import streamlit as st
-if "customer" not in st.session_state:
+if "customers" not in st.session_state:
   st.session_state.customers = []
 
 
