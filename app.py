@@ -1,13 +1,18 @@
 import streamlit as st
 if "customer" not in st.session_state:
   st.session_state.customers = []
+
+
 st.title("Installment Management System")
 st.write("Welcome to the Customer and Payments Management System")
 st.button("Add Customer")
 st.subheader("Add New Customer")
-st.write(customer)
+
+
 name = st.text_input("Customer Name")
 phone = st.text_input("Phone Number")
+
+
 if st.button("Save Customer"):
   if name and phone:
     st.session_state.customers.append({  "name": name, "phone": phone })
